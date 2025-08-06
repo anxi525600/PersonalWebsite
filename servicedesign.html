@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>個人介紹</title>
+   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M474.3 330.4c-23.7 91.9-94.2 144.6-201.9 148.4V429.6c0-48 26.4-74.4 74.4-74.4 62 0 99.2-37.2 99.2-99.2 0-61.4-36.5-98.3-97.4-99.1-33-69.3-146.5-64.7-177.2 0C110.5 157.7 74 194.6 74 256c0 62.1 37.3 99.4 99.4 99.4 48 0 74.6 26.2 74.6 74.4V479c-134.4-5-211.1-85.1-211.1-223 0-141.8 81.4-223.2 223.2-223.2 114.8 0 189.8 53.2 214.7 148.8H500C473.9 71.5 388.2 8 259.8 8 105 8 12 101.2 12 255.8 12 411.1 105.2 504.3 259.8 504c128.3 0 213.9-63.8 239.7-173.6zM357 182.3c41.4 3.5 64.2 29 64.2 73.7 0 48-26.4 74.4-74.4 74.4-28.6 0-49.3-9.6-61.6-27.3 83.1-16.6 75.6-99.7 71.8-120.8zm-81.7 97.4c-2.5-10.3-16.3-87 56.2-97 2.3 10.1 16.5 87.1-56.3 97zM260 132c28.6 0 49 9.7 61.4 27.6-28.4 5.5-49.4 20.6-61.6 43.5-12.2-22.9-33.2-38-61.6-43.5 12.4-17.7 33.3-27.4 61.6-27.4zm-71.5 50.7c73.2 10.6 58.9 86.8 56.5 97-72.4-9.8-59-87-56.3-97zM173.2 330.4c-48 0-74.4-26.4-74.4-74.4 0-44.4 22.9-70 64.2-73.7-6.8 37.2-1.4 106.5 71.7 120.8-12.1 17.6-32.8 27.3-61.1 27.3zm53.2 12.4A80.8 80.8 0 0 0 260 309.3c7.8 14.5 19.3 25.5 33.8 33.6a80.3 80.3 0 0 0 -33.6 33.8c-8-14.5-19.1-26.2-33.6-33.8z'/%3E%3C/svg%3E">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+        <!-- Header-->
+        <div class="header-section">
+          <div id="Navbar">
+            
+              <input type="checkbox" id="navToggle">
+              <label for="navToggle" class="floating-button">
+                  <i class="fas fa-bars"></i>
+              </label>
+              
+              <div id="sideNav">
+                  <label for="navToggle" class="close-btn">&times;</label>
+                  <ul class="nav flex-column">
+                      <li class="nav-item"><a href="index.html">首頁</a></li>
+                      <li class="nav-item"><a href="blog.html">BLOG</a></li>
+                      <li class="nav-item dropdown">
+                          <a class="nav-link dropdown-toggle" id="navbarDropdownBlog" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">經歷</a>
+                          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownBlog">
+                              <li><a class="dropdown-item" href="club.html">社團經歷</a></li>
+                              <li><a class="dropdown-item" href="intern.html">實習經歷</a></li>
+                              <li><a class="dropdown-item" href="servicedesign.html">服務設計</a></li>
+                              <li><a class="dropdown-item" href="graduation.html">畢業製作</a></li>
+                          </ul>
+                      </li>
+                      <li class="nav-item"><a href="work.html">作品</a></li>
+                      <li class="nav-item"><a href="contact.html">聯繫我</a></li>
+                  </ul>
+              </div>
+
+              <nav class="navbar navbar-expand-lg navbar-dark bg-light">
+              <div class="container px-5">
+  
+                <nav class="navbar bg-body-tertiary">
+                  <div class="container">
+                    <a class="navbar-brand" href="#">
+                      <i class="fa-brands fa-cotton-bureau"></i>
+                    </a>
+                  </div>
+                </nav>
+                
+                  <a class="navbar-brand" href="index.html">YENFANG LEE</a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                          <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+                          <li class="nav-item"><a class="nav-link" href="blog.html">BLOG</a></li>
+                          <li class="nav-item dropdown">
+                              <a class="nav-link dropdown-toggle" id="navbarDropdownBlog" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">經歷</a>
+                              <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownBlog">
+                                  <li><a class="dropdown-item" href="club.html">社團經歷</a></li>
+                                  <li><a class="dropdown-item" href="intern.html">實習經歷</a></li>
+                                  <li><a class="dropdown-item" href="servicedesign.html">服務設計</a></li>
+                                  <li><a class="dropdown-item" href="graduation.html">畢業製作</a></li>
+                              </ul>
+                          </li>
+                          <li class="nav-item"><a class="nav-link" href="work.html">作品</a></li>
+                          </li>
+                          <li class="nav-item"><a class="nav-link" href="contact.html">聯繫我</a></li>
+                      </ul>
+                  </div>
+              </div>
+              </nav>
+           </nav>
+          </div>
+      </div>
+
+
+ <!-- 歷史紀錄 -->
+ <div style="overflow-x: hidden;"> <!-- 外部容器，隐藏水平滚动条 -->
+      <div id="Breadcrumb">
+          <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+              <ol class="breadcrumb" style="position: relative; left: 160px; margin-top: 60px;">
+                  </br>
+                  <li class="breadcrumb-item"><a href="index.html"><strong>首頁</strong></a></li>
+                  <li class="breadcrumb-item active" aria-current="page"><strong>服務設計</strong></li>
+              </ol>
+          </nav>
+      </div>
+  </div>
+</div>
+
+
+  <div id="Scrollspy">
+    <div class="row">
+      <div class="col-3">
+        <nav id="navbar-example3" class="h-100 flex-column align-items-stretch pe-4 border-end ">
+          <nav class="nav nav-pills flex-column position">
+            <a class="nav-link" href="#item-1">輔大管院服務設計研究中心</a>
+        </nav>
+      </div>
+    
+      <div class="col-8">
+        <div data-bs-spy="scroll" data-bs-target="#navbar-example3" data-bs-smooth-scroll="true" class="scrollspy-example-2" tabindex="0">
+          <div id="item-1">
+            <!-- About section one-->
+            <section class="py-5" id="scroll-target">
+              <div class="container px-5 my-5">
+                  <div class="row gx-5 align-items-center">
+                      <div class="col-lg-6"><img class="img-fluid rounded mb-5 mb-lg-0" src="assect/promotion/img17.png" alt="image5" /></div>
+                      <div class="col-lg-6">
+                          <h2 class="fw-bolder">輔大管院服務設計研究中心</h2>
+                          <h4 class="fw-bolder">培訓成員 1m</h4></br>
+                          <p>參與「服務設計跨領域創新學生團隊培訓」研習課程，完整研習16小時，並透過「輔大校園指引優化」專題獲跨領域創新獎。</br></br>
+
+                            <p class="muted">此次課程中擔任行銷長的角色，與三位同級不同系組員一起籌備概念性專案。最終我們根據自己三年以來的校園體驗，定下改善輔大路標指引的目標。負責創意發想、 <a href="javascript:void(0);" data-bs-toggle="tooltip" data-bs-title="
+                              深度訪談是一種質性研究方法，旨在深入了解受訪者的觀點、經驗、感受和想法。">深度訪談</a> 、模型製作、路標拍攝、服務設計工具使用（<a href="javascript:void(0);" data-bs-toggle="tooltip" data-bs-title="人物誌是指根據研究和數據搜集，對潛在用戶或顧客的典型代表進行的詳細描述。">同理心地圖
+                              </a>、 <a href="javascript:void(0);" data-bs-toggle="tooltip" data-bs-title="顧客旅程地圖是一種視覺化工具，用於描述和理解顧客與產品或服務互動的整個過程。">顧客旅程地圖</a>、 <a href="javascript:void(0);" data-bs-toggle="tooltip" data-bs-title="服務藍圖是一種視覺化工具，用於描述服務如何以及在哪裡提供給顧客。它不僅描述了顧客與服務接觸的每個點，還涉及背後的內部流程、系統和人員，以及支持服務運作的各種要素。">服務藍圖</a>等）、專案發表。</p>
+                          </div>
+                      
+                      <div class="accordion mb-5 my-5" id="accordionExample">
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="headingOne">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    企劃初期
+                                </button>
+                            </h3>
+                            <div class="accordion-collapse collapse show" id="collapseOne" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                  主要跟隨上課內容完成專題進度，初期我們以製作輔大地圖APP為目標進行深度訪談與實境觀察，訪問身邊學生七名並實境觀察外賓一名，並據此製作出人物誌。
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                  企劃中期
+                                </button>
+                            </h3>
+                            <div class="accordion-collapse collapse" id="collapseTwo" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                  根據教授建議，將題材從線上APP轉換到線下實體路標改善，在此階段我們推翻了前期的顧客旅程地圖與服務藍圖並重新製作，同時開始拍攝輔大所有校園路標碼並於地圖上標點紀錄。
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h3 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                  企劃後期
+                                </button>
+                            </h3>
+                            <div class="accordion-collapse collapse" id="collapseThree" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                  後期我們著手製作路標與地圖模型，以風向標為靈感，製作出按下按鈕即可指出大樓方向的裝置（360度），改善目前路標僅有平面四個方向的難題，同時擬為所有大樓增添樓層圖與出口代號標
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button type="button" class="btn btn-secondary" data-bs-container="body" data-bs-toggle="popover" data-bs-placement="top" data-bs-content="服務設計是以使用者為中心的方法，旨在設計和優化服務體驗。它結合創意和系統思考，分析服務的各個接觸點和流程，以提升使用者滿意度和服務效能。服務設計涉及多個領域，包括研究、原型設計、測試和實施，目的是創造有價值、便捷且愉快的服務互動。">
+                      服務設計是什麼？
+                    </button>
+                  </div>
+              </div>
+          </section>
+          </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

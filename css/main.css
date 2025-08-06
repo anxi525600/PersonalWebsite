@@ -1,0 +1,296 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header-section {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+#Navbar {
+    height: 80px;
+    align-items: center;
+    justify-content: center;
+    color: rgb(116, 116, 116);
+    width: 100%;
+}
+
+.navbar-brand,
+.nav-link.navbar-link {
+    color: rgb(116, 116, 116) !important;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 35px; 
+    font-weight: bold; 
+}
+
+#Navbar a.nav-link {
+    color: rgb(116, 116, 116) !important; 
+}
+
+#sideNav a.nav-link {
+    color: rgb(255, 255, 255) !important; 
+}
+
+.dropdown-menu .dropdown-item {
+    color: rgb(116, 116, 116) !important; 
+}
+
+.dropdown-menu .dropdown-item:hover, 
+.dropdown-menu .dropdown-item:focus {
+    color: white !important; 
+    background-color: #007bff !important; 
+}
+
+#Breadcrumb {
+    height: 70px;
+    align-items: center;
+}
+
+
+#Carouse {
+    background-color: #212529;
+    height: 590px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.custom-img-size {
+    width: 600px !important;
+    height: 400px !important;
+}
+
+.carousel-item img {
+    
+    width: 100%;
+    height: 400px;
+    
+}
+
+
+
+#Contact {
+    padding: 10px;
+    width: 100%;
+    height: auto;
+    font-size: 1rem;
+    overflow: auto; 
+}
+
+#Contact img {
+    width: 300px  !important;
+    height: 300px  !important;
+    object-fit: cover  !important; 
+}
+
+#Contact .wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    grid-gap: 20px;
+    transition: all 0.5s ease;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.align-items-start {
+    align-items: flex-start;
+}
+
+.me-3 {
+    margin-right: 1rem !important; 
+}
+
+
+#Content {
+    padding: 10px;
+    width: 100%;
+    height: auto;
+    font-size: 1rem;
+    overflow: auto; 
+}
+
+.introduce {
+    font-size: 2rem !important; 
+}
+
+#Progres {
+    padding: 10px;
+    width: 100%;
+    height: auto;
+    font-size: 1rem;
+    overflow: auto; 
+}
+
+#Tablet {
+    padding: 10px;
+    width: 100%;
+    height: auto;
+    font-size: 1rem;
+    overflow: auto;
+}
+
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+.time-column {
+    width: 100px;
+}
+
+
+
+#Scrollspy {
+
+    height:1000px ;
+    width: 100%
+}
+
+.floating-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: rgba(0, 0, 0, 0.75);
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    color: white;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+#sideNav {
+    position: fixed;
+    left: -250px;
+    top: 0;
+    width: 250px;
+    height: 100%;
+    background-color: #212529;
+    color: white;
+    transition: left 0.3s;
+    z-index: 1000;
+    padding: 20px 10px; 
+}
+
+#navToggle:checked ~ #sideNav {
+    left: 0;
+}
+
+#navToggle {
+    display: none;
+}
+
+#sideNav .close-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+}
+
+.nav-item a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px; 
+    display: block;
+}
+
+.nav-item a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 20px;
+    transition: all 0.5s ease; 
+}
+
+
+
+
+@media (max-width: 768px) {
+    .wrapper {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-gap: 10px;
+    }
+    #Contact, #Content, #Progres, #Tablet, #Carouse {
+        padding: 10px;
+        width: 100%;
+        height: auto;
+        font-size: 1rem;
+    }
+
+    .responsive-img {
+        width: 100%;
+        height: auto;
+    }
+
+    .col-md-4 {
+        flex: 0 0 100%; 
+    }
+
+    .col-xl-5, .col-xxl-6 {
+        display: block; 
+        height: auto; 
+        max-width: 100%;
+    }
+
+    .text-xl-start {
+        text-align: center;
+    }
+    .d-flex {
+        flex-direction: column !important;
+    }
+
+    .align-items-start {
+        align-items: flex-start !important;
+    }
+
+    .justify-content-between {
+        justify-content: space-between !important;
+    }
+
+
+}
+
+@media (min-width: 768px) {
+    .wrapper {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-gap: 10px;
+        transition: all 0.5s ease;
+    }
+
+    .col-lg-3 {
+        display: grid;
+        grid: 1fr; 
+    }
+}
+

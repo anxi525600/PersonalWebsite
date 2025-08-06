@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>個人介紹</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M474.3 330.4c-23.7 91.9-94.2 144.6-201.9 148.4V429.6c0-48 26.4-74.4 74.4-74.4 62 0 99.2-37.2 99.2-99.2 0-61.4-36.5-98.3-97.4-99.1-33-69.3-146.5-64.7-177.2 0C110.5 157.7 74 194.6 74 256c0 62.1 37.3 99.4 99.4 99.4 48 0 74.6 26.2 74.6 74.4V479c-134.4-5-211.1-85.1-211.1-223 0-141.8 81.4-223.2 223.2-223.2 114.8 0 189.8 53.2 214.7 148.8H500C473.9 71.5 388.2 8 259.8 8 105 8 12 101.2 12 255.8 12 411.1 105.2 504.3 259.8 504c128.3 0 213.9-63.8 239.7-173.6zM357 182.3c41.4 3.5 64.2 29 64.2 73.7 0 48-26.4 74.4-74.4 74.4-28.6 0-49.3-9.6-61.6-27.3 83.1-16.6 75.6-99.7 71.8-120.8zm-81.7 97.4c-2.5-10.3-16.3-87 56.2-97 2.3 10.1 16.5 87.1-56.3 97zM260 132c28.6 0 49 9.7 61.4 27.6-28.4 5.5-49.4 20.6-61.6 43.5-12.2-22.9-33.2-38-61.6-43.5 12.4-17.7 33.3-27.4 61.6-27.4zm-71.5 50.7c73.2 10.6 58.9 86.8 56.5 97-72.4-9.8-59-87-56.3-97zM173.2 330.4c-48 0-74.4-26.4-74.4-74.4 0-44.4 22.9-70 64.2-73.7-6.8 37.2-1.4 106.5 71.7 120.8-12.1 17.6-32.8 27.3-61.1 27.3zm53.2 12.4A80.8 80.8 0 0 0 260 309.3c7.8 14.5 19.3 25.5 33.8 33.6a80.3 80.3 0 0 0 -33.6 33.8c-8-14.5-19.1-26.2-33.6-33.8z'/%3E%3C/svg%3E">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="js/main.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+        <!-- Header-->
+        <div class="header-section">
+            <div id="Navbar">
+              
+                <input type="checkbox" id="navToggle">
+                <label for="navToggle" class="floating-button">
+                    <i class="fas fa-bars"></i>
+                </label>
+                
+                <div id="sideNav">
+                    <label for="navToggle" class="close-btn">&times;</label>
+                    <ul class="nav flex-column">
+                        <li class="nav-item"><a href="index.html">首頁</a></li>
+                        <li class="nav-item"><a href="blog.html">BLOG</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" id="navbarDropdownBlog" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">經歷</a>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownBlog">
+                                <li><a class="dropdown-item" href="club.html">社團經歷</a></li>
+                                <li><a class="dropdown-item" href="intern.html">實習經歷</a></li>
+                                <li><a class="dropdown-item" href="servicedesign.html">服務設計</a></li>
+                                <li><a class="dropdown-item" href="graduation.html">畢業製作</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="work.html">作品</a></li>
+                        <li class="nav-item"><a href="contact.html">聯繫我</a></li>
+                    </ul>
+                </div>
+
+                <nav class="navbar navbar-expand-lg navbar-dark bg-light">
+                <div class="container px-5">
+    
+                  <nav class="navbar bg-body-tertiary">
+                    <div class="container">
+                      <a class="navbar-brand" href="#">
+                        <i class="fa-brands fa-cotton-bureau"></i>
+                      </a>
+                    </div>
+                  </nav>
+                  
+                    <a class="navbar-brand" href="index.html">YENFANG LEE</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+                            <li class="nav-item"><a class="nav-link" href="blog.html">BLOG</a></li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" id="navbarDropdownBlog" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">經歷</a>
+                                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownBlog">
+                                    <li><a class="dropdown-item" href="club.html">社團經歷</a></li>
+                                    <li><a class="dropdown-item" href="intern.html">實習經歷</a></li>
+                                    <li><a class="dropdown-item" href="servicedesign.html">服務設計</a></li>
+                                    <li><a class="dropdown-item" href="graduation.html">畢業製作</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="work.html">作品</a></li>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">聯繫我</a></li>
+                        </ul>
+                    </div>
+                </div>
+                </nav>
+             </nav>
+            </div>
+        </div>
+
+           <!-- Page Content-->
+           <section class="py-5">
+            <div class="container px-5 my-5">
+                <div class="row gx-5">
+                    <div class="col-lg-3">
+                        <div class="d-flex align-items-center mt-lg-5 mb-4">
+                            <img class="img-fluid rounded-circle" src="assect/promotion/img4.png" alt="..." width="70px" height="70px"/>
+                            <div class="ms-3">
+                                <div class="fw-bold">Yenfang Lee</div>
+                                <div class="text-muted">Taipei</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-9">
+                        <!-- Post content-->
+                        <article>
+                            <!-- Post header-->
+                            <header class="mb-4">
+                                <!-- Post title-->
+                                <h1 class="fw-bolder mb-1">「虛擬網紅」當道！Virtual Human是否會成為時尚業內數位行銷趨勢？</h1>
+                                <!-- Post meta content-->
+                                <div class="text-muted fst-italic mb-2">Novmeber 11, 2022</div>
+                                <!-- Post categories-->
+                                <a class="badge bg-secondary text-decoration-none link-light" href="#!">AI</a>
+                                <a class="badge bg-secondary text-decoration-none link-light" href="#!">KOL</a>
+                            </header>
+                            <!-- Preview image figure-->
+                            <figure class="mb-4"><img class="img-fluid rounded" src="assect/promotion/img9.png" alt="..." /></figure>
+                            <!-- Post content-->
+                            <section class="mb-5">
+                            </br>
+                                <p class="fs-5 mb-4">隨著網路的蓬勃發展，現今社會人人手機不離身，日常事物更多與網際網路掛勾，密不可分。以往透過報章雜誌、廣播與電視獲取信息的時代已然過去，曾經在此上活躍的名嘴政客已經不再是主要的信息傳播者；如今，KOL成為大眾獲取生活新訊的重要來源，擁有一個在網際網路上具有眾多粉絲的帳號，已經比在政論節目上口沫橫飛還要更具影響力。</p>
+                                <p class="fs-5 mb-4">近幾年元宇宙異軍突起，疫情下的變化也帶來了線上娛樂的改革。CGI（電腦合成影像）的發展，促使「虛擬網紅」這一概念橫空出世，徹底打亂了原有的KOL市場。許多國際時尚大牌，如Louis Vuitton、Gucci、Prada等，也看中這波趨勢，要利用這股潮流成為助攻品牌深植人心的新興力量。</p>
+                              </br>
+                                <h2 class="fw-bolder mb-4 mt-5">盤點當紅虛擬KOL</h2>
+                                <h2 class="fw-bolder fs-5 mb-4">#1 頭號虛擬網紅 — — Lil Miquela</h2>
+                                <figure class="mb-4"><img class="img-fluid rounded" src="assect/promotion/img11.png" alt="..." /></figure>
+                                <p class="fs-5 mb-4">這位可以說是當今網上名氣最高的虛擬KOL，全名為Miquela Sousa，是洛杉磯人工智能公司Burd創作的虛擬人物，在IG擁有297.3萬位追蹤者。曾與Gucci、Prada等知名品牌合作，登上過VOUGE，拍攝Calvin Klein廣告“My Calvins”等；也曾發布專輯，參與政治議題並發聲，堪稱是全能KOL。</p>
+                                <p class="fs-5 mb-4">在此之前，誰也沒有想到一個虛擬人物竟能握有許多大牌網紅都沒有的資源，但是Lil miquela做到了，甚至被時代雜誌評選為「最具影響力的網際網路人物」之一。</p>
+                              </br>
+                                <h2 class="fw-bolder fs-5 mb-4">#2 全球首位虛擬超模 — — Shudu Gram </h2>
+                                <figure class="mb-4"><img class="img-fluid rounded" src="assect/promotion/img12.png" alt="..." /></figure>
+                                <p class="fs-5 mb-4">相較於其他虛擬KOL，這是第一位以「超模」身分與世人接觸的虛擬網紅。擁有高挑身材、精緻五官與黝黑皮膚的她，似乎完美符合了世人看待超模的眼光，也對上了時尚大牌的品味。由英國攝影師 Cameron-James Wilson製作出的Shudu Gram，至今已在IG上累積23.7萬粉絲。</p>
+                                <p class="fs-5 mb-4">但其膚色也為她帶來了許多爭議，支持的人認為這是提倡膚色多樣性；反對的人則宣揚：「看來這個網紅帳號背後的白人寧願受益於這個受黑人女性啟發的數位創作，也不願讓一個真正的黑人女性獲得實質的成功。」</p>
+                              </br>
+                                <h2 class="fw-bolder fs-5 mb-4">#3 時尚明星 — — Noonoouri </h2>
+                                <figure class="mb-4"><img class="img-fluid rounded" src="assect/promotion/img10.png" alt="..." /></figure>
+                                <p class="fs-5 mb-4">Noonoouri與其他真人長相的虛擬網紅不同，如動畫般的大眼、巴掌大的小臉、洋娃娃身材，可以非常明顯地看出其虛擬人的身份。但與長相不符的是，Noonoouri可說是網際網路上擁有最多時尚資源的虛擬KOL， 代言過MCM、Dior、TOM FORD、Maison Martin Margiela、 Marc Jacobs、Chanel等精品品牌。</p>
+                                <p class="fs-5 mb-4">對於Noonoouri的創造者Joerg Zuber來說她不僅僅是一個虛擬人物：「她有內涵，堅持素食主義，不穿皮草，致力於可持續的時尚，Noonoouri是典範，也是想像力。」</p>
+                            
+                              </br>
+                                <h2 class="fw-bolder mb-4 mt-5">虛擬KOL的優缺點</h2>
+                                <p class="fs-5 mb-4">虛擬網紅聽上去似乎十分完美，不僅容貌身材不受時間影響、可控性高、並且不會像真人KOL一樣，捲入醜聞風波造成品牌損失（例如近期的Kanye West失言），但一切真的那麼完美無缺嗎？每件事物皆具有兩面性，編者統整了以下三點：</p>
+                                
+                                <h2 class="fw-bolder fs-5 mb-4">#1 無法被觀眾接受</h2>
+                                <p class="fs-5 mb-4">當你第一眼看到虛擬網紅，首先浮現的印象是否不是對現今技術的讚嘆，而是「噁心」？著名的恐怖谷理論解釋了這種現象：當非人的東西越像人，人們便會下意識感到排斥。</p>
+                                <p class="fs-5 mb-4">如今的虛擬KOL多往真人長相靠近，但AI感卻無法除去，反而造成大眾觀感不佳。虛擬人物想要模擬出真人的「溫度」，還有一段距離。</p>
+                              
+                                <h2 class="fw-bolder fs-5 mb-4">#2 完美長相、逆天身材的背後，淺藏的價值觀</h2>
+                                <p class="fs-5 mb-4">每個虛擬KOL都有著姣好的面孔與符合世人價值觀的好身材，永遠都是以最完美的狀態出現在眾人的眼中。</p>
+                                <p class="fs-5 mb-4">但在現實生活中，沒有人會長得像虛擬KOL那樣，她們就像是套上了層層濾鏡的人般，早就無真實性可言。因此有人認為：虛擬KOL是否在宣揚一種畸形的審美觀呢？</p>                             
+                              
+                                <h2 class="fw-bolder fs-5 mb-4">#3 虛擬KOL所發出的「聲音」</h2>
+                                <p class="fs-5 mb-4"> 眾所周知，虛擬網紅背後都會有一個團隊在默默操作，貼文、限動、合作乃至整個虛擬人的人設與未來發展，都由其一手規劃。如此，虛擬KOL所提倡的種種觀念、評論的種種議題，也不過是背後之人的所言所思，與個人意志無關。</p>
+                                <p class="fs-5 mb-4">如果未來虛擬KOL充斥網路社會，是否我們再也難聽到素人發聲？這個未來似乎離我們很遙遠，但目前仍有個問題值得警醒：透過「發聲」，虛擬KOL是否淪落為斂財的工具？ </p>                             
+                            </br>
+                                <h2 class="fw-bolder mb-4 mt-5">結論</h2>
+                                <p class="fs-5 mb-4">現在我們回到最一開始的問題：虛擬人類是否會成為時尚業內數位行銷趨勢？以目前來說，是難以形成主要趨勢的。</p>
+                                <p class="fs-5 mb-4">隨著技術發展，如今虛擬KOL可說是如雨後春筍般冒出，也有越來越多品牌看到這部分的商機，但這個價值會一直延續下去嗎？虛擬KOL對比真人KOL可以說是毫無顯著優勢，一旦新鮮感消失，輕則失去流量，重則特色被複製，在網路上變得不再特殊，甚至帶給整個群體「千篇一律」的印象。且現在真人KOL市場可以說是趨近飽和，選在這個當口進入市場，「它們」的存在，還會對真人KOL產生威脅嗎？</p>
+                                <p class="fs-5 mb-4">虛擬KOL在目前市場上仍不能取代真人KOL，畢竟除了本身知名度外，個人花邊、線上線下活動、互動以及產品用後感想與背書，這些只有真人KOL才能操作並引起觀眾注意的數位行銷環節，也是虛擬網紅最缺少的一塊。</p>
+                                <p class="fs-5 mb-4">當然隨著科技日新月異，虛擬人物變的越發真實，若未來能結合NFT與原宇宙，說不定能夠開闢一條新的道路。不過筆者認為，虛擬KOL能夠大放異彩的未來，還要很久以後才能實現了。</p>
+                              </br>                            </br>
+                                <h6 class="fw-bolder mb-2 mt-2" style="color: rgb(152, 152, 152);">Reference </h6>
+                                <h6 class="mb-2 mt-2" style="color: rgb(152, 152, 152);">5 Notable Virtual Influencer + Brand Partnerships（刊物：Virtual Humans；作者：Christopher Travers；2020.04.12）</h6>
+                                <h6 class="mb-2 mt-2" style="color: rgb(152, 152, 152);">Better Than Human：數位時代下的產物，「虛擬網紅」將成為時尚界的意見領袖？（刊物：the Femin；作者：CYNDI.H；2018.09.10）</h6>
+                                <h6 class="mb-2 mt-2" style="color: rgb(152, 152, 152);">Real Or Fake：電子世代的時尚影響力，全球首位虛擬超模Shudu Gram（刊物：the Femin；作者：FEI W；2018.02.26）</h6>
+                                <h6 class="mb-2 mt-2" style="color: rgb(152, 152, 152);">Noonoouri征服了國際時尚界。你們是否知道，她是在慕尼黑被創造出來的？這是她的故事。  （刊物：deutschland,de；作者：Christina Iglhaut；2019.01.14）</h6>
+                                <h6 class="mb-2 mt-2" style="color: rgb(152, 152, 152);">【影響力行銷系列】Lesson 6：虛擬網紅的未來進行式（刊物：凱絡媒體週報；作者：范慧如；2020.11.19）</h6>
+                                <h6 class="mb-2 mt-2" style="color: rgb(152, 152, 152);">連 Dior 都它粉絲！虛擬 Icon NooNoouri 上遍各大精品廣告，它究竟是誰？ 網友：這粉絲數真的沒在開玩笑⋯⋯  （刊物：JUKSY；作者：Meihsin；2018.11.08）</h6>
+                              
+                              </section>
+                        </article>
+                        <!-- Comments section-->
+                        <section>
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <!-- Comment form-->
+                                    <form class="mb-4"><textarea class="form-control" rows="3" placeholder="請輸入文字..."></textarea></form>
+                                    <!-- Comment with nested comments-->
+                                    <div class="d-flex mb-4">
+                                        <!-- Parent comment-->
+                                        <div class="flex-shrink-0"><img class="rounded-circle" src="https://dummyimage.com/50x50/ced4da/6c757d.jpg" alt="..." /></div>
+                                        <div class="ms-3">
+                                            <div class="fw-bold">匿名</div>
+                                            隱藏留言
+                                            <!-- Child comment 1-->
+                                            <div class="d-flex mt-4">
+                                                <div class="flex-shrink-0"><img class="rounded-circle" src="https://dummyimage.com/50x50/ced4da/6c757d.jpg" alt="..." /></div>
+                                                <div class="ms-3">
+                                                    <div class="fw-bold">匿名</div>
+                                                    隱藏留言
+                                                </div>
+                                            </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <nav aria-label="Page navigation example">
+            <ul class="pagination justify-content-center">
+              <li class="page-item disabled">
+                <a class="page-link">Previous</a>
+              </li>
+              <li class="page-item"><a class="page-link" href="#">1</a></li>
+              <li class="page-item"><a class="page-link" href="#">2</a></li>
+              <li class="page-item"><a class="page-link" href="#">3</a></li>
+              <li class="page-item">
+                <a class="page-link" href="#">Next</a>
+              </li>
+            </ul>
+          </nav>
+                    <!-- Blog preview section-->
+            <section class="py-4">
+                <div class="container px-5">
+                    <h2 class="fw-bolder fs-5 mb-4">其他post</h2>
+                    <div class="row gx-5">
+                        <div class="col-lg-4 mb-5">
+                            <div class="card h-100 shadow border-0">
+                                <img class="card-img-top" src="assect/promotion/img15.png" alt="..." />
+                                <div class="card-body p-4">
+                                    <div class="badge bg-primary bg-gradient rounded-pill mb-2">News</div>
+                                    <a class="text-decoration-none link-dark stretched-link" href="#!"><div class="h5 card-title mb-3"><strong>區塊鏈技術如何應用於改善供應鏈</strong></div></a>
+                                    <p class="card-text mb-0">
+                                        在當今全球化經濟環境中，供應鏈的透明度與效率成為企業競爭的關鍵因素。區塊鏈技術，憑藉其去中心化、不可篡改和高透明度的特性，正逐步改變著供應鏈管理的面貌...</p>
+                                </div>
+                                <div class="card-footer p-4 pt-0 bg-transparent border-top-0">
+                                    <div class="d-flex align-items-end justify-content-between">
+                                        <div class="d-flex align-items-center">
+                                            <img class="rounded-circle me-3" src="assect/promotion/img4.png" alt="..." width="60px" height="60px" />
+                                            <div class="small">
+                                                <div class="fw-bold">Yenfang Lee</div>
+                                                <div class="text-muted">March 12, 2023 &middot; 6 min read</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 mb-5">
+                            <div class="card h-100 shadow border-0">
+                                <img class="card-img-top" src="assect/promotion/img14.png" alt="..." />
+                                <div class="card-body p-4">
+                                    <div class="badge bg-primary bg-gradient rounded-pill mb-2">Media</div>
+                                    <a class="text-decoration-none link-dark stretched-link" href="#!"><div class="h5 card-title mb-3"><strong>韓國釜山/大邱四天遊</strong></div></a>
+                                    <p class="card-text mb-0">在這個忙碌的城市生活中，誰不想來一場說走就走的旅行呢？</br>這次，我來到迷人的釜山和充滿魅力的大邱。悠閒的海濱步道...</p>
+                                </div>
+                                <div class="card-footer p-4 pt-0 bg-transparent border-top-0">
+                                    <div class="d-flex align-items-end justify-content-between">
+                                        <div class="d-flex align-items-center">
+                                            <img class="rounded-circle me-3" src="assect/promotion/img4.png" alt="..." width="60px" height="60px" />
+                                            <div class="small">
+                                                <div class="fw-bold">Yenfang Lee</div>
+                                                <div class="text-muted">March 23, 2023 &middot; 4 min read</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-4 mb-5">
+                            <div class="card h-100 shadow border-0">
+                                <img class="card-img-top" src="assect/promotion/img13.png"..." />
+                                <div class="card-body p-4">
+                                    <div class="badge bg-primary bg-gradient rounded-pill mb-2">News</div>
+                                    <a class="text-decoration-none link-dark stretched-link" href="#!"><div class="h5 card-title mb-3"><strong>2024 Maison Margiela 高定秀場...</strong></div></a>
+                                    <p class="card-text mb-0">
+                                        在巴黎的璀璨夜晚，時尚界的目光無不聚焦於那熠熠生輝的舞台，因為John Galliano再一次以其天馬行空的創意和無與倫比的設計才華征服了世界...</p>
+                                </div>
+                                <div class="card-footer p-4 pt-0 bg-transparent border-top-0">
+                                    <div class="d-flex align-items-end justify-content-between">
+                                        <div class="d-flex align-items-center">
+                                            <img class="rounded-circle me-3" src="assect/promotion/img4.png" alt="..." width="60px" height="60px" />
+                                            <div class="small">
+                                                <div class="fw-bold">Yenfang Lee</div>
+                                                <div class="text-muted">April 2, 2023 &middot; 10 min read</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-end mb-5 mb-xl-0">
+                        <a class="text-decoration-none" href="#!">
+                            More stories
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+    </main>
+
+</body>
+</html>

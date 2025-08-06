@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人介紹</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cpath d='M474.3 330.4c-23.7 91.9-94.2 144.6-201.9 148.4V429.6c0-48 26.4-74.4 74.4-74.4 62 0 99.2-37.2 99.2-99.2 0-61.4-36.5-98.3-97.4-99.1-33-69.3-146.5-64.7-177.2 0C110.5 157.7 74 194.6 74 256c0 62.1 37.3 99.4 99.4 99.4 48 0 74.6 26.2 74.6 74.4V479c-134.4-5-211.1-85.1-211.1-223 0-141.8 81.4-223.2 223.2-223.2 114.8 0 189.8 53.2 214.7 148.8H500C473.9 71.5 388.2 8 259.8 8 105 8 12 101.2 12 255.8 12 411.1 105.2 504.3 259.8 504c128.3 0 213.9-63.8 239.7-173.6zM357 182.3c41.4 3.5 64.2 29 64.2 73.7 0 48-26.4 74.4-74.4 74.4-28.6 0-49.3-9.6-61.6-27.3 83.1-16.6 75.6-99.7 71.8-120.8zm-81.7 97.4c-2.5-10.3-16.3-87 56.2-97 2.3 10.1 16.5 87.1-56.3 97zM260 132c28.6 0 49 9.7 61.4 27.6-28.4 5.5-49.4 20.6-61.6 43.5-12.2-22.9-33.2-38-61.6-43.5 12.4-17.7 33.3-27.4 61.6-27.4zm-71.5 50.7c73.2 10.6 58.9 86.8 56.5 97-72.4-9.8-59-87-56.3-97zM173.2 330.4c-48 0-74.4-26.4-74.4-74.4 0-44.4 22.9-70 64.2-73.7-6.8 37.2-1.4 106.5 71.7 120.8-12.1 17.6-32.8 27.3-61.1 27.3zm53.2 12.4A80.8 80.8 0 0 0 260 309.3c7.8 14.5 19.3 25.5 33.8 33.6a80.3 80.3 0 0 0 -33.6 33.8c-8-14.5-19.1-26.2-33.6-33.8z'/%3E%3C/svg%3E">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/main.css">
+    <script src="js/main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  </head>
+<body>
+        <!-- Header-->
+        <div class="header-section">
+            <div id="Navbar">
+              
+                <input type="checkbox" id="navToggle">
+                <label for="navToggle" class="floating-button">
+                    <i class="fas fa-bars"></i>
+                </label>
+                
+                <div id="sideNav">
+                    <label for="navToggle" class="close-btn">&times;</label>
+                    <ul class="nav flex-column">
+                        <li class="nav-item"><a href="index.html">首頁</a></li>
+                        <li class="nav-item"><a href="blog.html">BLOG</a></li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" id="navbarDropdownBlog" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">經歷</a>
+                            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownBlog">
+                                <li><a class="dropdown-item" href="club.html">社團經歷</a></li>
+                                <li><a class="dropdown-item" href="intern.html">實習經歷</a></li>
+                                <li><a class="dropdown-item" href="servicedesign.html">服務設計</a></li>
+                                <li><a class="dropdown-item" href="graduation.html">畢業製作</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="work.html">作品</a></li>
+                        <li class="nav-item"><a href="contact.html">聯繫我</a></li>
+                    </ul>
+                </div>
+
+                <nav class="navbar navbar-expand-lg navbar-dark bg-light">
+                <div class="container px-5">
+    
+                  <nav class="navbar bg-body-tertiary">
+                    <div class="container">
+                      <a class="navbar-brand" href="#">
+                        <i class="fa-brands fa-cotton-bureau"></i>
+                      </a>
+                    </div>
+                  </nav>
+                  
+                    <a class="navbar-brand" href="index.html">YENFANG LEE</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+                            <li class="nav-item"><a class="nav-link" href="blog.html">BLOG</a></li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" id="navbarDropdownBlog" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">經歷</a>
+                                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownBlog">
+                                    <li><a class="dropdown-item" href="club.html">社團經歷</a></li>
+                                    <li><a class="dropdown-item" href="intern.html">實習經歷</a></li>
+                                    <li><a class="dropdown-item" href="servicedesign.html">服務設計</a></li>
+                                    <li><a class="dropdown-item" href="graduation.html">畢業製作</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="work.html">作品</a></li>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">聯繫我</a></li>
+                        </ul>
+                    </div>
+                </div>
+                </nav>
+             </nav>
+            </div>
+        </div>
+
+    <div id="Carouse">
+      <header class="bg-dark py-5">
+          <div class="container-fluid px-5">
+              <div class="row justify-content-center align-items-center">
+                  <!-- 文字 -->
+                  <div class="col-lg-8 col-xl-7 col-xxl-6 col text-center">
+                    <div class="my-5 text-center text-xl-start">
+                        <h1 class="display-5 fw-bolder text-white mb-2">輔大織品系51屆畢展</h1>
+                        <p class="lead fw-normal text-white-50 mb-4">以「機車騎行外套新產品開發」為題，與橋登品牌合作開發防摔型與氣候型騎型外套，獲頒產學合作組特優、壁報設計獎與線上展示獎</p>
+                        <div class="d-grid gap-3 d-sm-flex justify-content-sm-center justify-content-xl-start">
+                            <a class="btn btn-primary btn-lg px-4 me-sm-3" href="#features">了解更多</a>
+                            <a class="btn btn-outline-light btn-lg px-4" href="contact.html">聯繫我</a>
+                        </div>
+                    </div>
+                </div>
+                  <!-- 圖片 -->
+<div class="col-xl-5 col-xxl-6 d-none d-xl-block text-center carousel-container">
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img class="img-fluid rounded-3 my-5 custom-img-size" src="assect/promotion/img1.png" alt="img1">
+            </div>
+            <div class="carousel-item">
+                <img class="img-fluid rounded-3 my-5 custom-img-size" src="assect/promotion/img2.png" alt="img2">
+            </div>
+            <div class="carousel-item">
+                <img class="img-fluid rounded-3 my-5 custom-img-size" src="assect/promotion/img3.png" alt="img3">
+            </div>
+            <!-- 按鈕 -->
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</div>
+
+              </div>
+          </div>
+      </header>
+  </div>
+
+
+  <div id="Contact">
+    <section class="py-5" id="features">
+        <div class="container px-5 my-5">
+            <div class="row gx-5 align-items-start">
+                <div class="col-lg-4 mb-5 mb-lg-0">
+                    <h2 class="fw-bolder mb-0 introduce">聯繫方式</h2>
+                </div>
+                <div class="col-lg-8">
+                    <div class="row gx-5 row-cols-1 row-cols-md-2 align-items-start">
+                        <div class="col mb-5 h-100 col-lg-11">
+                            <div class="feature bg-primary bg-gradient text-white rounded-3 mb-3"><i class="bi bi-collection"></i></div>
+                            <div class="d-flex align-items-start justify-content-between">
+                                <div style="margin-top: 5px; width: 300px; height: 300px;">
+                                    <img src="assect/promotion/img4.png" alt="照片" class="img-fluid rounded me-3" style="width: 100%; height: 100%; object-fit: cover; max-width: 300px; max-height: 300px;">
+                                </div>
+                                <div style="height: 60px;"></div>
+                                <div style="margin-left: 60px;">
+                                    <p class="mb-0 mt-1">
+                                        <strong>李姸昉 Yenfang Lee</strong> </br></br>
+                                        <strong>Taiwan, Taipei</strong> </br></br>
+                                        <strong>輔仁大學織品服裝學系織品服飾行銷組 大四</strong> </br></br>
+                                        <strong>Contact：</strong></br></br>
+                                        <strong>yanfang140@gmail.com</strong>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+
+
+        <div id="Content">
+                      <section class="py-5" id="features">
+                        <div class="container px-5 my-5">
+                            <div class="row gx-5">
+                                <div class="col-lg-4 mb-5 mb-lg-0"><h2 class="fw-bolder mb-0 introduce">自我介紹</h2></div>
+                                <div class="col-lg-8">
+                                    <div class="row gx-5 row-cols-1 row-cols-md-2">
+                                        <div class="col mb-5 h-100 col-lg-11">
+                                            <div class="feature bg-primary bg-gradient text-white rounded-3 mb-3"><i class="bi bi-collection"></i></div>
+                                            <p class="mb-0">我叫李姸昉，輔大織品系行銷組大學生，熱愛一切與美有聯繫的事物，有一顆充滿奇思妙想的腦袋與凡事力求完美的特質。</br></br>
+
+
+                                              四年的求學過程，浸淫在織品與時尚的領域，使我對於服飾產業的潮流變化更加敏感。課堂上頻繁的團體報告，淬鍊了我的創意發想、統整與策劃能力；每一次的專題經驗，都能幫助我掌握更多的技能。</br></br>
+                                              
+                                              
+                                              課餘的閒暇時間，我嘗試探索不同領域，在繪畫、攝影、時尚、美妝、寫作均有涉獵。大二加入輔大電影藝術研究社並接任美宣，與幹部合作舉辦多項展演活動，包括與台灣女性影展合作。</br></br>
+                                              
+                                              
+                                              邁入大三階段，我嘗試向外發展，分別在輔大外語學院CFLL行銷組與清韻科技股份有限公司進行兩段實習，獲益良多。在此期間，一場演講令我接觸到了服務設計的領域，因此加入輔大管院所開設的服務設計跨領域創新學生團隊培訓。這次課程讓我產生了對服務設計的興趣，也成功與團隊策劃「輔大校園指引改善」概念專題，獲得跨領域創新獎。</br></br>
+                                              
+                                              
+                                              大四期間，團隊與橋登股份有限公司合作，開發防摔型與氣候型的騎行外套，獲系上獎項肯定與民眾熱情回饋。後續我們也將此項計畫投入創業競賽，未來將以產品上市量產為目標。</br></br>
+                                              
+                                              
+                                              感謝您看到這邊，如有興趣與我聯繫，可透過上方信箱。真摯期望能有機會與您合作，謝謝。</p>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+        </div>
+
+        <div id="Progres">
+          <section class="py-5" id="features">
+              <div class="container px-5 my-5">
+                  <div class="row gx-5">
+                      <div class="col-lg-4 mb-5 mb-lg-0">
+                          <h2 class="fw-bolder mb-0 introduce">軟體技能</h2>
+                      </br></br>
+                          <ul class="list-group col-lg-8">
+                              <li class="list-group-item">
+                                  <input class="form-check-input me-1" type="radio" name="listGroupRadio" value="design" id="designRadio" checked>
+                                  <label class="form-check-label" for="designRadio">設計類</label>
+                              </li>
+                              <li class="list-group-item">
+                                  <input class="form-check-input me-1" type="radio" name="listGroupRadio" value="3d" id="3dRadio">
+                                  <label class="form-check-label" for="3dRadio">3D類</label>
+                              </li>
+                              <li class="list-group-item">
+                                  <input class="form-check-input me-1" type="radio" name="listGroupRadio" value="office" id="officeRadio">
+                                  <label class="form-check-label" for="officeRadio">文書類</label>
+                              </li>
+                              <li class="list-group-item">
+                                  <input class="form-check-input me-1" type="radio" name="listGroupRadio" value="edit" id="editRadio">
+                                  <label class="form-check-label" for="editRadio">剪輯類</label>
+                              </li>
+                              <li class="list-group-item">
+                                  <input class="form-check-input me-1" type="radio" name="listGroupRadio" value="programming" id="programmingRadio">
+                                  <label class="form-check-label" for="programmingRadio">程式類</label>
+                              </li>
+                          </ul>
+                      </div>
+                      <div class="col-lg-8">
+                          <div class="row gx-5 row-cols-1 row-cols-md-2">
+  
+                              <div class="col mb-5 h-100 col-lg-11 skill-category" id="designSkills">
+                                  <h4><strong>設計類</strong></h4>
+                                  <p>Adobe Photoshop</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 85%"></div>
+                                  </div>
+                                  <p>Adobe Illustrator</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 75%"></div>
+                                  </div>
+                                  <p>Adobe Indesign</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 70%"></div>
+                                  </div>
+                                  <p>Canva</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 95%"></div>
+                                  </div>
+                                  <p>Clip Studio</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 50%"></div>
+                                  </div>
+                                  <p>SAI2</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped progress-bar-animated" style="width: 90%"></div>
+                                  </div>
+                              </div>
+  
+                              <div class="col mb-5 h-100 col-lg-11 skill-category d-none" id="3dSkills">
+                                  <h4><strong>3D類</strong></h4>
+                                  <p>CLO3d</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped bg-warning progress-bar-animated" style="width: 40%"></div>
+                                  </div>
+                                  <p>Marvelous Designer</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped bg-warning progress-bar-animated" style="width: 40%"></div>
+                                  </div>
+                                  <p>Unity</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped bg-warning progress-bar-animated" style="width: 10%"></div>
+                                  </div>
+                              </div>
+  
+                              <div class="col mb-5 h-100 col-lg-11 skill-category d-none" id="officeSkills">
+                                  <h4><strong>文書類</strong></h4>
+                                  <p>Word</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped bg-success progress-bar-animated" style="width: 80%"></div>
+                                  </div>
+                                  <p>Power Point</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped bg-success progress-bar-animated" style="width: 90%"></div>
+                                  </div>
+                                  <p>Excel</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped bg-success progress-bar-animated" style="width: 20%"></div>
+                                  </div>
+                              </div>
+  
+                              <div class="col mb-5 h-100 col-lg-11 skill-category d-none" id="editSkills">
+                                  <h4><strong>剪輯類</strong></h4>
+                                  <p>Adobe Premiere</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped bg-danger progress-bar-animated" style="width: 20%"></div>
+                                  </div>
+                              </div>
+  
+                              <div class="col mb-5 h-100 col-lg-11 skill-category d-none" id="programmingSkills">
+                                  <h4><strong>程式類</strong></h4>
+                                  <p>HTML/CSS</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped bg-info progress-bar-animated" style="width: 30%"></div>
+                                  </div>
+                                  <p>Python</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped bg-info progress-bar-animated" style="width: 20%"></div>
+                                  </div>
+                                  <p>C++</p>
+                                  <div class="progress mb-3">
+                                      <div class="progress-bar progress-bar-striped bg-info progress-bar-animated" style="width: 10%"></div>
+                                  </div>
+                              </div>
+  
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </section>
+      </div>
+
+        <div id="Table">
+          <section class="py-5" id="features">
+            <div class="container px-5 my-5">
+                <div class="row gx-5">
+                    <div class="col-lg-4 mb-5 mb-lg-0"><h2 class="fw-bolder mb-0 introduce">近期行程</h2></br><h6>藍色時段已滿</h6></div>         
+                    <div class="col-lg-8">
+                        <div class="row gx-5 row-cols-1 row-cols-md-2">
+                            <div class="col mb-5 h-100 col-lg-11">
+                                <div class="feature bg-primary bg-gradient text-white rounded-3 mb-3"><i class="bi bi-collection"></i></div>
+                                <p class="mb-0">
+                                  
+                                  <table class="table table-bordered">
+                                      <thead>
+                                          <tr>
+                                              <th class="time-column">時間</th>
+                                              <th>周一</th>
+                                              <th>周二</th>
+                                              <th>周三</th>
+                                              <th>周四</th>
+                                              <th>周五</th>
+                                              <th>周六</th>
+                                              <th>周日</th>
+                                          </tr>
+                                      </thead>
+                                      <tbody>
+                                          <tr>
+                                              <td>7:00-8:00</td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                          </tr>
+                                          <tr>
+                                              <td>8:00-9:00</td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                          </tr>
+                                          <tr>
+                                              <td>9:00-10:00</td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                          </tr>
+                                          <tr>
+                                              <td>10:00-11:00</td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                          </tr>
+                                          <tr>
+                                              <td>11:00-12:00</td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                          </tr>
+                                          <tr>
+                                              <td>12:00-13:00</td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                          </tr>
+                                          <tr>
+                                              <td>13:00-14:00</td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                          </tr>
+                                          <tr>
+                                              <td>14:00-15:00</td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                          </tr>
+                                          <tr>
+                                              <td>15:00-16:00</td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                          </tr>
+                                          <tr>
+                                              <td>16:00-17:00</td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                          </tr>
+                                          <tr>
+                                              <td>17:00-18:00</td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                          </tr>
+                                          <tr>
+                                              <td>18:00-19:00</td>
+                                              <td  class="table-info"></td>
+                                              <td  class="table-info"></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                          </tr>
+                                          <tr>
+                                              <td>19:00-20:00</td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                          </tr>
+                                          <tr>
+                                              <td>20:00-21:00</td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                          </tr>
+                                          <tr>
+                                              <td>21:00-22:00</td>
+                                              <td  class="table-info"></td>
+                                              <td></td>
+                                              <td class="table-info"></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                              <td></td>
+                                          </tr>
+                                      </tbody>
+                                  </table>
+
+
+        </div>
+      </br>
+    </div>
+  </div>
+</div>
+</div>
+</section>
+
+</html>
